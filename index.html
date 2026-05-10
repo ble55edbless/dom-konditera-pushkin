@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+
+  <title>Дом кондитера Пушкин — кондитерская в Евпатории</title>
+  <meta name="description" content="Авторская кондитерская «Дом кондитера Пушкин» в Евпатории. Свежая выпечка, торты, кофе и завтраки. Каждый день с 8:00 до 20:00." />
+  <meta name="theme-color" content="#FAF7F2" />
+
+  <!-- Security headers -->
+  <meta http-equiv="Content-Security-Policy"
+    content="
+      default-src 'self';
+      script-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
+      style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://fonts.gstatic.com;
+      font-src 'self' https://fonts.gstatic.com;
+      img-src 'self' data: https://images.unsplash.com https://lh3.googleusercontent.com;
+      frame-src https://yandex.ru https://*.yandex.ru;
+      connect-src 'self' https://docs.google.com;
+    " />
+  <meta http-equiv="X-Content-Type-Options" content="nosniff" />
+  <meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin" />
+  <!-- X-Frame-Options must be set via an HTTP header on the server (see README.txt). -->
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Дом кондитера Пушкин" />
+  <meta property="og:description" content="Авторская кондитерская в Евпатории. Каждое пирожное — это история, рассказанная со вкусом." />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=1200&q=80&auto=format" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Inter:wght@400;500;600&display=swap" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23C8864A'/%3E%3Ctext x='50%25' y='55%25' text-anchor='middle' dominant-baseline='middle' fill='%23FAF7F2' font-family='Georgia,serif' font-weight='700' font-size='18'%3EП%3C/text%3E%3C/svg%3E" />
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a class="nav-logo" href="#home" aria-label="Главная">
+        <strong>Дом кондитера</strong>
+        <small>ПУШКИН</small>
+      </a>
+
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#home">Главная</a></li>
+          <li><a href="#about">О нас</a></li>
+          <li><a href="menu.html">Меню</a></li>
+          <li><a href="#gallery">Галерея</a></li>
+          <li><a href="#contacts">Контакты</a></li>
+        </ul>
+      </nav>
+
+      <a class="btn btn-primary nav-cta" href="tel:+79785159569">
+        Забронировать стол
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav-drawer">
+        <span class="bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="nav-overlay" aria-hidden="true"></div>
+  <aside class="nav-drawer" id="nav-drawer" aria-label="Мобильная навигация">
+    <ul>
+      <li><a href="#home">Главная</a></li>
+      <li><a href="#about">О нас</a></li>
+      <li><a href="menu.html">Меню</a></li>
+      <li><a href="#gallery">Галерея</a></li>
+      <li><a href="#contacts">Контакты</a></li>
+    </ul>
+    <a class="btn btn-primary nav-cta" href="tel:+79785159569">Забронировать стол</a>
+  </aside>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="home">
+      <div class="hero-bg" aria-hidden="true">
+        <img
+          src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=1800&q=80&auto=format&fit=crop"
+          alt=""
+          width="1800" height="1200"
+          fetchpriority="high"
+          decoding="async" />
+      </div>
+
+      <div class="hero-content">
+        <h1 class="hero-headline">Искусство вкуса —<br/>в каждом пирожном</h1>
+        <p class="hero-sub">
+          Авторская кондитерская, где каждый десерт — это история, рассказанная со вкусом.
+          Свежая выпечка, ароматный кофе и тёплая атмосфера в самом сердце Евпатории.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="menu.html">Смотреть меню</a>
+          <a class="btn btn-secondary" href="#contacts">Как нас найти</a>
+        </div>
+      </div>
+
+      <div class="hero-scroll-hint" aria-hidden="true">Прокрутите вниз</div>
+    </section>
+
+    <!-- About -->
+    <section class="section about" id="about">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <span class="section-label">О нас</span>
+            <h2 class="section-headline">Место, куда хочется возвращаться</h2>
+            <p>
+              «Дом кондитера Пушкин» родился из любви к маленьким радостям.
+              Мы печём так, как пекли в семьях наших бабушек — с уважением к
+              рецепту, времени и людям, которые сядут за наш столик.
+            </p>
+            <p>
+              Только натуральные ингредиенты: фермерское молоко, сливочное масло
+              82,5%, сезонные ягоды и крымский мёд. Никаких сухих смесей и
+              ароматизаторов — только настоящий вкус.
+            </p>
+            <p>
+              Уютные диваны, мягкий свет и негромкая музыка — идеально
+              для свиданий, семейных встреч и неспешного утреннего кофе.
+            </p>
+
+            <div class="about-stats">
+              <div class="about-stat">
+                <strong>9</strong>
+                <span>лет на кухне</span>
+              </div>
+              <div class="about-stat">
+                <strong>120+</strong>
+                <span>авторских позиций</span>
+              </div>
+              <div class="about-stat">
+                <strong>4.9★</strong>
+                <span>средняя оценка</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-image reveal">
+            <img
+              src="https://images.unsplash.com/photo-1517433670267-08bbd4be890f?w=900&q=80&auto=format&fit=crop"
+              alt="Витрина с десертами"
+              width="900" height="1125"
+              loading="lazy" decoding="async" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured menu strip -->
+    <section class="section featured" id="menu-preview">
+      <div class="container">
+        <div class="reveal" style="text-align:center; margin-bottom: var(--space-xl);">
+          <span class="section-label">Меню</span>
+          <h2 class="section-headline" style="margin-left:auto; margin-right:auto;">
+            Любимые позиции наших гостей
+          </h2>
+        </div>
+
+        <div class="featured-grid reveal-stagger">
+          <article class="featured-card">
+            <div class="featured-card-img">
+              <img src="https://images.unsplash.com/photo-1586985288989-7c61d0acec1f?w=800&q=80&auto=format&fit=crop"
+                   alt="Медовик «Пушкин»" loading="lazy" decoding="async" width="800" height="500" />
+            </div>
+            <div class="featured-card-body">
+              <h3>Медовик «Пушкин»</h3>
+              <p>Классический медовый торт со сметанным кремом и грецким орехом.</p>
+            </div>
+          </article>
+
+          <article class="featured-card">
+            <div class="featured-card-img">
+              <img src="https://images.unsplash.com/photo-1551404973-761c83cd8339?w=800&q=80&auto=format&fit=crop"
+                   alt="Эклер с фисташкой" loading="lazy" decoding="async" width="800" height="500" />
+            </div>
+            <div class="featured-card-body">
+              <h3>Эклер с фисташкой</h3>
+              <p>Нежное заварное пирожное с фисташковым кремом.</p>
+            </div>
+          </article>
+
+          <article class="featured-card">
+            <div class="featured-card-img">
+              <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?w=800&q=80&auto=format&fit=crop"
+                   alt="Раф ванильный" loading="lazy" decoding="async" width="800" height="500" />
+            </div>
+            <div class="featured-card-body">
+              <h3>Раф ванильный</h3>
+              <p>Сливки, ванильный сахар и свежий эспрессо.</p>
+            </div>
+          </article>
+
+          <article class="featured-card">
+            <div class="featured-card-img">
+              <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?w=800&q=80&auto=format&fit=crop"
+                   alt="Сырники со сметаной" loading="lazy" decoding="async" width="800" height="500" />
+            </div>
+            <div class="featured-card-body">
+              <h3>Сырники со сметаной</h3>
+              <p>Творожные сырники, домашняя сметана и ягодный соус.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="featured-cta reveal">
+          <a class="btn btn-ghost" href="menu.html">Открыть полное меню →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery -->
+    <section class="section gallery" id="gallery">
+      <div class="container">
+        <div class="reveal" style="text-align:center; margin-bottom: var(--space-xl);">
+          <span class="section-label">Галерея</span>
+          <h2 class="section-headline" style="margin-left:auto; margin-right:auto;">
+            Атмосфера и кухня
+          </h2>
+        </div>
+
+        <div class="gallery-grid reveal-stagger">
+          <div class="gallery-item gi-tall">
+            <img src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?w=800&q=80&auto=format&fit=crop"
+                 alt="Ассорти десертов" loading="lazy" decoding="async" width="800" height="1067" />
+            <span class="caption">Ассорти десертов</span>
+          </div>
+          <div class="gallery-item gi-square">
+            <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?w=800&q=80&auto=format&fit=crop"
+                 alt="Свежие торты" loading="lazy" decoding="async" width="800" height="800" />
+            <span class="caption">Свежие торты</span>
+          </div>
+          <div class="gallery-item gi-wide">
+            <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=800&q=80&auto=format&fit=crop"
+                 alt="Утренний круассан" loading="lazy" decoding="async" width="800" height="600" />
+            <span class="caption">Утренний круассан</span>
+          </div>
+          <div class="gallery-item gi-portrait">
+            <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=800&q=80&auto=format&fit=crop"
+                 alt="Ароматный капучино" loading="lazy" decoding="async" width="800" height="1000" />
+            <span class="caption">Ароматный капучино</span>
+          </div>
+          <div class="gallery-item gi-square">
+            <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=800&q=80&auto=format&fit=crop"
+                 alt="Тарт с малиной" loading="lazy" decoding="async" width="800" height="800" />
+            <span class="caption">Тарт с малиной</span>
+          </div>
+          <div class="gallery-item gi-tall">
+            <img src="https://images.unsplash.com/photo-1607349913338-fca6f7fc42d0?w=800&q=80&auto=format&fit=crop"
+                 alt="Бриошь с корицей" loading="lazy" decoding="async" width="800" height="1067" />
+            <span class="caption">Бриошь с корицей</span>
+          </div>
+          <div class="gallery-item gi-wide">
+            <img src="https://images.unsplash.com/photo-1525351484163-7529414344d8?w=800&q=80&auto=format&fit=crop"
+                 alt="Авокадо-тост" loading="lazy" decoding="async" width="800" height="600" />
+            <span class="caption">Авокадо-тост</span>
+          </div>
+          <div class="gallery-item gi-square">
+            <img src="https://images.unsplash.com/photo-1569864358642-9d1684040f43?w=800&q=80&auto=format&fit=crop"
+                 alt="Макарон ассорти" loading="lazy" decoding="async" width="800" height="800" />
+            <span class="caption">Макарон ассорти</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contacts -->
+    <section class="section contacts" id="contacts">
+      <div class="container">
+        <div class="reveal" style="text-align:center; margin-bottom: var(--space-xl);">
+          <span class="section-label">Контакты</span>
+          <h2 class="section-headline" style="margin-left:auto; margin-right:auto;">
+            Заходите в гости
+          </h2>
+        </div>
+
+        <div class="contacts-grid">
+          <div class="contacts-info reveal">
+            <ul>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                  <circle cx="12" cy="10" r="3"/>
+                </svg>
+                <div>
+                  <strong>Адрес</strong>
+                  <a href="https://yandex.com/maps/11463/evpatoria/?ll=33.345135%2C45.198849&mode=poi&poi%5Bpoint%5D=33.344278%2C45.199272&poi%5Buri%5D=ymapsbm1%3A%2F%2Forg%3Foid%3D29336876054&z=18.65"
+                     target="_blank" rel="noopener noreferrer">
+                    Евпатория, ул. Пушкина, 8 — открыть в Яндекс.Картах
+                  </a>
+                </div>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.13 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                </svg>
+                <div>
+                  <strong>Телефон</strong>
+                  <a href="tel:+79785159569">+7 (978) 515-95-69</a>
+                </div>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="12" r="10"/>
+                  <polyline points="12 6 12 12 16 14"/>
+                </svg>
+                <div>
+                  <strong>Часы работы</strong>
+                  <span>Ежедневно с 8:00 до 20:00</span>
+                </div>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="12" r="10"/>
+                  <path d="M2 12h20"/>
+                  <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+                </svg>
+                <div>
+                  <strong>Социальные сети</strong>
+                  <div class="contacts-socials" style="margin-top:8px;">
+                    <a href="https://vk.com/pushkina8konditer" target="_blank" rel="noopener noreferrer" aria-label="ВКонтакте">
+                      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                        <path d="M2 6.5h3.7c.4 0 .7.3.9.7 1 2.7 2.4 5 3.4 5 .3 0 .5-.3.5-1V7c-.1-.7-.4-1-.9-1.1H9.3v-.3a2 2 0 0 1 1.8-.6h2.6c.7 0 .9.4.9 1.1v4.5c0 .7.3 1 .6 1 .6 0 1.7-1.5 2.7-4.4.2-.5.5-.8 1-.8h3.1c.7 0 .8.4.7.8a18 18 0 0 1-3.1 5c-.3.3-.3.6 0 1 .3.4 1.7 1.7 2.5 2.7.5.8.8 1.4-.2 1.4h-3c-.6 0-.9-.3-1.4-.9-.5-.6-1.4-1.6-2-1.6-.5 0-.7.2-.7 1V18c0 .6-.2 1-1.6 1-2.4 0-5-1.4-7-4-2.8-3.7-3.6-6.5-3.6-7 0-.4.1-.6.5-.6z"/>
+                      </svg>
+                    </a>
+                  </div>
+                </div>
+              </li>
+            </ul>
+
+            <a class="btn btn-primary" href="tel:+79785159569">Позвонить нам</a>
+          </div>
+
+          <div class="contacts-form reveal">
+            <h3>Забронировать столик</h3>
+            <p>Оставьте номер — перезвоним и подтвердим бронь в течение 15 минут.</p>
+
+            <form id="contact-form" novalidate>
+              <div class="field">
+                <label for="cf-name">Имя</label>
+                <input type="text" id="cf-name" name="name" required minlength="2" maxlength="100" autocomplete="name" placeholder="Как к вам обращаться?" />
+                <span class="field-error"></span>
+              </div>
+
+              <div class="field">
+                <label for="cf-phone">Телефон</label>
+                <input type="tel" id="cf-phone" name="phone" required autocomplete="tel" placeholder="+7 (___) ___-__-__" />
+                <span class="field-error"></span>
+              </div>
+
+              <div class="field">
+                <label for="cf-message">Комментарий <span style="text-transform:none; opacity:.6;">(необязательно)</span></label>
+                <textarea id="cf-message" name="message" maxlength="500" placeholder="Дата, время, особые пожелания"></textarea>
+                <span class="field-error"></span>
+              </div>
+
+              <button type="submit" class="btn btn-primary" style="width:100%;">Отправить заявку</button>
+              <p class="form-status" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+
+        <div class="contacts-map reveal" style="margin-top: var(--space-xl);">
+          <iframe
+            title="Дом кондитера Пушкин на Яндекс.Картах"
+            src="https://yandex.ru/map-widget/v1/?ll=33.346447%2C45.198708&z=16&pt=33.346447,45.198708,pm2rdm"
+            width="100%" height="400"
+            loading="lazy"
+            allowfullscreen></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <h2>Дом кондитера Пушкин</h2>
+          <p>Авторская кондитерская в Евпатории. Каждый десерт — это история, рассказанная со вкусом.</p>
+        </div>
+
+        <div>
+          <h4>Навигация</h4>
+          <ul>
+            <li><a href="#home">Главная</a></li>
+            <li><a href="menu.html">Меню</a></li>
+            <li><a href="#contacts">Контакты</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Контакты</h4>
+          <ul>
+            <li><a href="tel:+79785159569">+7 (978) 515-95-69</a></li>
+            <li>Евпатория, ул. Пушкина, 8</li>
+            <li>Ежедневно 8:00–20:00</li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Мы в соцсетях</h4>
+          <div class="footer-socials">
+            <a href="https://vk.com/pushkina8konditer" target="_blank" rel="noopener noreferrer" aria-label="ВКонтакте">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20" aria-hidden="true">
+                <path d="M2 6.5h3.7c.4 0 .7.3.9.7 1 2.7 2.4 5 3.4 5 .3 0 .5-.3.5-1V7c-.1-.7-.4-1-.9-1.1H9.3v-.3a2 2 0 0 1 1.8-.6h2.6c.7 0 .9.4.9 1.1v4.5c0 .7.3 1 .6 1 .6 0 1.7-1.5 2.7-4.4.2-.5.5-.8 1-.8h3.1c.7 0 .8.4.7.8a18 18 0 0 1-3.1 5c-.3.3-.3.6 0 1 .3.4 1.7 1.7 2.5 2.7.5.8.8 1.4-.2 1.4h-3c-.6 0-.9-.3-1.4-.9-.5-.6-1.4-1.6-2-1.6-.5 0-.7.2-.7 1V18c0 .6-.2 1-1.6 1-2.4 0-5-1.4-7-4-2.8-3.7-3.6-6.5-3.6-7 0-.4.1-.6.5-.6z"/>
+              </svg>
+            </a>
+            <a href="#" aria-label="Instagram" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="20" height="20" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                <path d="M16 11.37a4 4 0 1 1-7.91 1.18A4 4 0 0 1 16 11.37z"/>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> Дом кондитера Пушкин. Все права защищены.</span>
+        <span>Сделано с теплом в Евпатории</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll-to-top -->
+  <button class="to-top" type="button" aria-label="Наверх">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15"/>
+    </svg>
+  </button>
+
+  <script src="js/page-transition.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
